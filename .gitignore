@@ -6,6 +6,7 @@ dist/
 
 # Tauri/Rust builds
 target/
+src-tauri/gen/
 
 # logs
 npm-debug.log*

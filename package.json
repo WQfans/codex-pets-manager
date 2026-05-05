@@ -1,14 +1,14 @@
 {
-  "name": "codex-pets-manager",
+  "name": "ccpets",
   "version": "0.1.0",
   "private": true,
   "workspaces": [
-    "apps/petdex-manager"
+    "apps/ccpets-manager"
   ],
   "scripts": {
-    "dev": "npm --workspace apps/petdex-manager run tauri:dev",
-    "build": "npm --workspace apps/petdex-manager run tauri:build",
-    "check": "npm --workspace apps/petdex-manager run check",
-    "test": "npm --workspace apps/petdex-manager run test"
+    "dev": "npm --workspace apps/ccpets-manager run tauri:dev",
+    "build": "npm --workspace apps/ccpets-manager run tauri:build",
+    "check": "npm --workspace apps/ccpets-manager run check",
+    "test": "npm --workspace apps/ccpets-manager run test"
   }
 }

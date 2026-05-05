@@ -1,8 +1,8 @@
 {
   "$schema": "https://schema.tauri.app/config/2",
-  "productName": "Petdex Manager",
+  "productName": "CCPets",
   "version": "0.1.0",
-  "identifier": "run.crafter.petdex-manager",
+  "identifier": "run.crafter.ccpets",
   "build": {
     "beforeDevCommand": "npm run dev",
     "beforeBuildCommand": "npm run build",
@@ -12,11 +12,24 @@
   "app": {
     "windows": [
       {
-        "title": "Petdex Manager",
+        "title": "CCPets",
+        "label": "main",
         "width": 920,
         "height": 640,
         "minWidth": 720,
         "minHeight": 520,
+        "visible": true
+      },
+      {
+        "title": "CCPets Overlay",
+        "label": "overlay",
+        "url": "/overlay",
+        "width": 220,
+        "height": 220,
+        "decorations": false,
+        "transparent": true,
+        "alwaysOnTop": true,
+        "resizable": false,
         "visible": true
       }
     ],
@@ -26,7 +39,7 @@
   },
   "bundle": {
     "active": true,
-    "targets": "all",
-    "icon": []
+    "targets": ["app"],
+    "icon": ["icons/icon.png"]
   }
 }
